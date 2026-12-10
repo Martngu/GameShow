@@ -1,0 +1,1671 @@
+{
+  "id": "meowney-time",
+  "name": "Meowney Time",
+  "updatedAt": null,
+  "schema": 2,
+  "ownerId": "",
+  "shareable": true,
+  "settings": {
+    "deductOnWrong": true,
+    "autoOpenBuzzers": true,
+    "playersCanArm": true,
+    "boosters": {
+      "double": 1,
+      "steal": 1,
+      "shield": 1
+    }
+  },
+  "rounds": [
+    {
+      "id": "round-1",
+      "type": "board",
+      "title": "Round 1",
+      "hideOnBuzz": true,
+      "values": [
+        100,
+        200,
+        300,
+        400,
+        500
+      ],
+      "disappearDelaySec": 6,
+      "categories": [
+        {
+          "id": "r1-science",
+          "title": "Science",
+          "clues": [
+            {
+              "id": "r1-science-q1",
+              "question": "Which planet is known as the Red Planet?",
+              "answer": "Mars",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-science-q2",
+              "question": "Name all states of matter.",
+              "answer": "Solid, liquid, gas, and plasma",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-science-q3",
+              "question": "Named after the Roman messenger god and... [TODO]",
+              "answer": "Gallium",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-science-q4",
+              "question": "Which metal naturally turns green when it oxidises?",
+              "answer": "Copper",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-science-q5",
+              "question": "Which mineral sits at 10 on the Mohs hardness scale?",
+              "answer": "Diamond",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r1-geography",
+          "title": "Geography",
+          "clues": [
+            {
+              "id": "r1-geography-q1",
+              "question": "Which country has the largest land area in the world?",
+              "answer": "Russia",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-geography-q2",
+              "question": "What is the longest river in the world?",
+              "answer": "The Nile",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-geography-q3",
+              "question": "Which river flows through the centre of Paris?",
+              "answer": "The Seine",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-geography-q4",
+              "question": "What is the capital of Australia?",
+              "answer": "Canberra",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-geography-q5",
+              "question": "Counting overseas territories, which country spans the most time zones?",
+              "answer": "France",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r1-games",
+          "title": "Games",
+          "clues": [
+            {
+              "id": "r1-games-q1",
+              "question": "What is the best-selling individual video game of all time?",
+              "answer": "Minecraft",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-games-q2",
+              "question": "What is this video game character's name?",
+              "answer": "Link",
+              "notes": "[TODO] Needs a picture of Link (no image was supplied).",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-games-q3",
+              "question": "How many different tetromino shapes appear in Tetris?",
+              "answer": "Seven",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-games-q4",
+              "question": "How many dots are there in total on a standard six-sided die?",
+              "answer": "21",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-games-q5",
+              "question": "Which online gaming platform has the highest [TODO]",
+              "answer": "Roblox",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r1-social",
+          "title": "Social media Trends",
+          "clues": [
+            {
+              "id": "r1-social-q1",
+              "question": "In 2016, this mobile game was released and had people out walking around catching creatures. Which game?",
+              "answer": "Pokemon Go",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-social-q2",
+              "question": "In 2016, a viral trend had groups of people freezing in place like statues while a camera moved around them. What was it called?",
+              "answer": "The Mannequin Challenge",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-social-q3",
+              "question": "What year was this image trending?",
+              "answer": "2015",
+              "notes": "[TODO] Needs the 2015 trending picture (no image was supplied).",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-social-q4",
+              "question": "In January 2013, this YouTuber accidentally started the Harlem Shake craze. Who is it? [TODO]",
+              "answer": "Joji (George Miller / Filthy Frank)",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-social-q5",
+              "question": "In 2012 this song was the first to reach a billion views on YouTube. Which song?",
+              "answer": "Gangnam Style - PSY",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r1-animals",
+          "title": "Animal facts",
+          "clues": [
+            {
+              "id": "r1-animals-q1",
+              "question": "What do you call a group of pandas?",
+              "answer": "An embarrassment",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-animals-q2",
+              "question": "What is a group of crows called?",
+              "answer": "A murder",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-animals-q3",
+              "question": "What animal is Tails, from the hit game Sonic the Hedgehog?",
+              "answer": "A fox",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-animals-q4",
+              "question": "How much in NL does a 1st Quality Dairy Cow cost? [TODO]",
+              "answer": "€1,575 - €2,075",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": true,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r1-animals-q5",
+              "question": "A farmer has seventeen sheep, and all but nine of them run away during a thunderstorm. While she is out searching the hills in the pouring rain for the missing animals, calling their names one by one, how many sheep does the farmer still have waiting safely in the field?",
+              "answer": "Nine (yeah idk at made [TODO]",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round-2",
+      "type": "board",
+      "title": "Round 2",
+      "hideOnBuzz": true,
+      "values": [
+        200,
+        400,
+        600,
+        800,
+        1000
+      ],
+      "disappearDelaySec": 6,
+      "categories": [
+        {
+          "id": "r2-bonds",
+          "title": "common bonds",
+          "clues": [
+            {
+              "id": "r2-bonds-q1",
+              "question": "root, draft, ginger",
+              "answer": "beer",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-bonds-q2",
+              "question": "Ear, brake, steel",
+              "answer": "drum",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": true,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-bonds-q3",
+              "question": "KEY, PAD, COMBINATION",
+              "answer": "Lock",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-bonds-q4",
+              "question": "SUN, MOON, STAR",
+              "answer": "Light",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-bonds-q5",
+              "question": "COLD, DRY, GREEN",
+              "answer": "Room",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r2-calender",
+          "title": "Calender",
+          "clues": [
+            {
+              "id": "r2-calender-q1",
+              "question": "Which date is only added to the calendar once every four years?",
+              "answer": "February 29, in 2028",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-calender-q2",
+              "question": "According to the Chinese zodiac, 2026 is the Year of which animal?",
+              "answer": "The horse.",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-calender-q3",
+              "question": "What date is Christmas officially?",
+              "answer": "25th december.",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-calender-q4",
+              "question": "How many seconds are in an hour?",
+              "answer": "3600",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-calender-q5",
+              "question": "What year is our lord and saviour, Jesus Christ, believed to have been born?",
+              "answer": "between 6 and 4 BC",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r2-culture",
+          "title": "Culture",
+          "clues": [
+            {
+              "id": "r2-culture-q1",
+              "question": "replicate the gesture indians use for... [TODO]",
+              "answer": "left and right nod",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-culture-q2",
+              "question": "Which language is spoken as the primary language in Brazil? [TODO]",
+              "answer": "Portuguese",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-culture-q3",
+              "question": "Name all NEW seven wonders of the world.",
+              "answer": "Great Wall of China, Petra, Christ the Redeemer, Machu Picchu, Chichen Itza, Colosseum, Taj Mahal",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-culture-q4",
+              "question": "In Japanese, what does \"Kintsugi\" refer to?",
+              "answer": "Repairing broken pottery with gold",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-culture-q5",
+              "question": "In which country did this colorful spring festival originate? [TODO]",
+              "answer": "Holi - India",
+              "notes": "[TODO] Needs a Holi festival picture (no image was supplied).",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r2-mafs",
+          "title": "mafs",
+          "clues": [
+            {
+              "id": "r2-mafs-q1",
+              "question": "What is the symbol between 2 and 3 called?",
+              "answer": "Caret",
+              "notes": "2 ^ 3",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-mafs-q2",
+              "question": "Solve the following: 4 + 6 / 2 * 3 + (8 / 4)",
+              "answer": "15",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-mafs-q3",
+              "question": "A father and son's ages add up to 42. The father is thirteen times as old as the son. How old is the son? [TODO]",
+              "answer": "3 (if the son is 3, the father is 39)",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-mafs-q4",
+              "question": "Solve this",
+              "answer": "$0.05",
+              "notes": "[TODO] Probably has a picture of the puzzle (no image was supplied).",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-mafs-q5",
+              "question": "What comes next in the sequence: 2, 6, 12, 20, 30, ...?",
+              "answer": "42",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "r2-lango",
+          "title": "Internet lango",
+          "clues": [
+            {
+              "id": "r2-lango-q1",
+              "question": "This American band has gotten billboards no. 1... [TODO]",
+              "answer": "Imagine Dragon deez nuts",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-lango-q2",
+              "question": "Released in 2018, this multiplayer action... [TODO]",
+              "answer": "Sea of Thieves nuts",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-lango-q3",
+              "question": "A genre of creative work that imitates other work... [TODO]",
+              "answer": "a parody ez nuts",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-lango-q4",
+              "question": "A fermented tea drink, this beverage became a... [TODO]",
+              "answer": "Kombucha",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "r2-lango-q5",
+              "question": "This flowering plant was introduced to Europe in... [TODO]",
+              "answer": "tulips",
+              "notes": "",
+              "image": "",
+              "disappearOnBuzz": true,
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round-3",
+      "type": "wager",
+      "title": "Wager and draw",
+      "hideOnBuzz": true,
+      "category": "Final wager",
+      "prompt": "This game hit 3,257,248 concurrent players on steam.",
+      "answer": "PUBG: Battlegrounds",
+      "notes": "https://steamdb.info/app/578080/charts/#max",
+      "image": "",
+      "drawing": true
+    },
+    {
+      "id": "round-4",
+      "type": "fastmoney",
+      "title": "Fast Meowney Finale",
+      "hideOnBuzz": true,
+      "timerSec": 25,
+      "goal": 200,
+      "scoring": "versus",
+      "allowDuplicates": false,
+      "prompts": [
+        {
+          "id": "fm1",
+          "prompt": "",
+          "notes": "",
+          "answers": [
+            {
+              "text": "",
+              "points": 40
+            },
+            {
+              "text": "",
+              "points": 25
+            },
+            {
+              "text": "",
+              "points": 15
+            },
+            {
+              "text": "",
+              "points": 10
+            },
+            {
+              "text": "",
+              "points": 5
+            }
+          ]
+        },
+        {
+          "id": "fm2",
+          "prompt": "",
+          "notes": "",
+          "answers": [
+            {
+              "text": "",
+              "points": 40
+            },
+            {
+              "text": "",
+              "points": 25
+            },
+            {
+              "text": "",
+              "points": 15
+            },
+            {
+              "text": "",
+              "points": 10
+            },
+            {
+              "text": "",
+              "points": 5
+            }
+          ]
+        },
+        {
+          "id": "fm3",
+          "prompt": "",
+          "notes": "",
+          "answers": [
+            {
+              "text": "",
+              "points": 40
+            },
+            {
+              "text": "",
+              "points": 25
+            },
+            {
+              "text": "",
+              "points": 15
+            },
+            {
+              "text": "",
+              "points": 10
+            },
+            {
+              "text": "",
+              "points": 5
+            }
+          ]
+        },
+        {
+          "id": "fm4",
+          "prompt": "",
+          "notes": "",
+          "answers": [
+            {
+              "text": "",
+              "points": 40
+            },
+            {
+              "text": "",
+              "points": 25
+            },
+            {
+              "text": "",
+              "points": 15
+            },
+            {
+              "text": "",
+              "points": 10
+            },
+            {
+              "text": "",
+              "points": 5
+            }
+          ]
+        },
+        {
+          "id": "fm5",
+          "prompt": "",
+          "notes": "",
+          "answers": [
+            {
+              "text": "",
+              "points": 40
+            },
+            {
+              "text": "",
+              "points": 25
+            },
+            {
+              "text": "",
+              "points": 15
+            },
+            {
+              "text": "",
+              "points": 10
+            },
+            {
+              "text": "",
+              "points": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

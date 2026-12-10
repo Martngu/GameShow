@@ -1,0 +1,757 @@
+{
+  "pack": {
+    "id": "gameshowguy-6-answers",
+    "title": "6-Answer Starter Pack",
+    "label": "Starter pack",
+    "version": 1,
+    "readOnly": true,
+    "answersPerPrompt": 6,
+    "notice": "Starter pack: 24 ready-made prompts with six survey answers each, so you can try Fast Money straight away. The points are made-up sample values, not real survey results. This file is read-only: copy prompts into your own show or save them as a custom set, and edit those copies freely."
+  },
+  "prompts": [
+    {
+      "id": "starter-001",
+      "category": "Cats",
+      "prompt": "Name something a cat knocks off a table.",
+      "answers": [
+        {
+          "text": "A glass or cup",
+          "points": 34
+        },
+        {
+          "text": "A phone",
+          "points": 24
+        },
+        {
+          "text": "A plant",
+          "points": 16
+        },
+        {
+          "text": "A pen or pencil",
+          "points": 12
+        },
+        {
+          "text": "Keys",
+          "points": 8
+        },
+        {
+          "text": "A plate of food",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-002",
+      "category": "Money",
+      "prompt": "Name a place people hide cash at home.",
+      "answers": [
+        {
+          "text": "Under the mattress",
+          "points": 38
+        },
+        {
+          "text": "In a sock drawer",
+          "points": 22
+        },
+        {
+          "text": "Inside a book",
+          "points": 15
+        },
+        {
+          "text": "In the freezer",
+          "points": 12
+        },
+        {
+          "text": "In a cookie tin",
+          "points": 8
+        },
+        {
+          "text": "Behind a picture frame",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "starter-003",
+      "category": "Money",
+      "prompt": "Name something you would buy first if you won the lottery.",
+      "answers": [
+        {
+          "text": "A house",
+          "points": 30
+        },
+        {
+          "text": "A car",
+          "points": 25
+        },
+        {
+          "text": "Pay off debts",
+          "points": 18
+        },
+        {
+          "text": "A vacation",
+          "points": 12
+        },
+        {
+          "text": "Gifts for family",
+          "points": 9
+        },
+        {
+          "text": "Jewelry",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-004",
+      "category": "Cats",
+      "prompt": "Name a reason a cat wakes you up at night.",
+      "answers": [
+        {
+          "text": "It is hungry",
+          "points": 42
+        },
+        {
+          "text": "It wants to play",
+          "points": 23
+        },
+        {
+          "text": "It wants attention",
+          "points": 14
+        },
+        {
+          "text": "It wants to go outside",
+          "points": 10
+        },
+        {
+          "text": "It is knocking things over",
+          "points": 7
+        },
+        {
+          "text": "It is meowing for no reason",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "starter-005",
+      "category": "Everyday",
+      "prompt": "Name something people keep in a wallet.",
+      "answers": [
+        {
+          "text": "Cash",
+          "points": 28
+        },
+        {
+          "text": "A credit card",
+          "points": 22
+        },
+        {
+          "text": "A driver's license",
+          "points": 18
+        },
+        {
+          "text": "Photos",
+          "points": 14
+        },
+        {
+          "text": "Receipts",
+          "points": 11
+        },
+        {
+          "text": "Coins",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "starter-006",
+      "category": "Money",
+      "prompt": "Name something a billionaire might own.",
+      "answers": [
+        {
+          "text": "A yacht",
+          "points": 34
+        },
+        {
+          "text": "A private jet",
+          "points": 24
+        },
+        {
+          "text": "A mansion",
+          "points": 16
+        },
+        {
+          "text": "A sports car",
+          "points": 12
+        },
+        {
+          "text": "An island",
+          "points": 8
+        },
+        {
+          "text": "An art collection",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-007",
+      "category": "Party",
+      "prompt": "Name a snack people eat on game night.",
+      "answers": [
+        {
+          "text": "Chips",
+          "points": 38
+        },
+        {
+          "text": "Pizza",
+          "points": 22
+        },
+        {
+          "text": "Popcorn",
+          "points": 15
+        },
+        {
+          "text": "Candy",
+          "points": 12
+        },
+        {
+          "text": "Pretzels",
+          "points": 8
+        },
+        {
+          "text": "Cookies",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "starter-008",
+      "category": "Cats",
+      "prompt": "Name a sound a cat makes.",
+      "answers": [
+        {
+          "text": "Meow",
+          "points": 30
+        },
+        {
+          "text": "Purr",
+          "points": 25
+        },
+        {
+          "text": "Hiss",
+          "points": 18
+        },
+        {
+          "text": "Chirp",
+          "points": 12
+        },
+        {
+          "text": "Growl",
+          "points": 9
+        },
+        {
+          "text": "Yowl",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-009",
+      "category": "Money",
+      "prompt": "Name a place you might find a lot of coins.",
+      "answers": [
+        {
+          "text": "A fountain",
+          "points": 42
+        },
+        {
+          "text": "A piggy bank",
+          "points": 23
+        },
+        {
+          "text": "Couch cushions",
+          "points": 14
+        },
+        {
+          "text": "An arcade",
+          "points": 10
+        },
+        {
+          "text": "A laundromat",
+          "points": 7
+        },
+        {
+          "text": "A car cup holder",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "starter-010",
+      "category": "Everyday",
+      "prompt": "Name something to do indoors on a rainy day.",
+      "answers": [
+        {
+          "text": "Watch a movie",
+          "points": 28
+        },
+        {
+          "text": "Read a book",
+          "points": 22
+        },
+        {
+          "text": "Play board games",
+          "points": 18
+        },
+        {
+          "text": "Bake something",
+          "points": 14
+        },
+        {
+          "text": "Take a nap",
+          "points": 11
+        },
+        {
+          "text": "Play video games",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "starter-011",
+      "category": "Party",
+      "prompt": "Name a prize you might win on a game show.",
+      "answers": [
+        {
+          "text": "Cash",
+          "points": 34
+        },
+        {
+          "text": "A new car",
+          "points": 24
+        },
+        {
+          "text": "A vacation",
+          "points": 16
+        },
+        {
+          "text": "A television",
+          "points": 12
+        },
+        {
+          "text": "Furniture or appliances",
+          "points": 8
+        },
+        {
+          "text": "A boat",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-012",
+      "category": "Party",
+      "prompt": "Name a card game.",
+      "answers": [
+        {
+          "text": "Poker",
+          "points": 38
+        },
+        {
+          "text": "Go Fish",
+          "points": 22
+        },
+        {
+          "text": "Blackjack",
+          "points": 15
+        },
+        {
+          "text": "Solitaire",
+          "points": 12
+        },
+        {
+          "text": "Uno",
+          "points": 8
+        },
+        {
+          "text": "Rummy",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "starter-013",
+      "category": "Everyday",
+      "prompt": "Name a yellow fruit.",
+      "answers": [
+        {
+          "text": "Banana",
+          "points": 30
+        },
+        {
+          "text": "Lemon",
+          "points": 25
+        },
+        {
+          "text": "Pineapple",
+          "points": 18
+        },
+        {
+          "text": "Mango",
+          "points": 12
+        },
+        {
+          "text": "Pear",
+          "points": 9
+        },
+        {
+          "text": "Grapefruit",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-014",
+      "category": "Everyday",
+      "prompt": "Name something you do before leaving the house.",
+      "answers": [
+        {
+          "text": "Lock the door",
+          "points": 42
+        },
+        {
+          "text": "Grab keys, phone and wallet",
+          "points": 23
+        },
+        {
+          "text": "Brush your teeth",
+          "points": 14
+        },
+        {
+          "text": "Put on shoes",
+          "points": 10
+        },
+        {
+          "text": "Feed the pet",
+          "points": 7
+        },
+        {
+          "text": "Turn off the lights",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "starter-015",
+      "category": "Money",
+      "prompt": "Name a job where you handle lots of money.",
+      "answers": [
+        {
+          "text": "Bank teller",
+          "points": 28
+        },
+        {
+          "text": "Cashier",
+          "points": 22
+        },
+        {
+          "text": "Accountant",
+          "points": 18
+        },
+        {
+          "text": "Banker",
+          "points": 14
+        },
+        {
+          "text": "Casino dealer",
+          "points": 11
+        },
+        {
+          "text": "Armored truck driver",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "starter-016",
+      "category": "Cats",
+      "prompt": "Name something that comes in a cat-shaped version.",
+      "answers": [
+        {
+          "text": "A stuffed toy",
+          "points": 34
+        },
+        {
+          "text": "A cookie cutter",
+          "points": 24
+        },
+        {
+          "text": "A mug",
+          "points": 16
+        },
+        {
+          "text": "A lucky cat statue",
+          "points": 12
+        },
+        {
+          "text": "A keychain",
+          "points": 8
+        },
+        {
+          "text": "A pillow",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-017",
+      "category": "Money",
+      "prompt": "Name a way to save money.",
+      "answers": [
+        {
+          "text": "Make a budget",
+          "points": 38
+        },
+        {
+          "text": "Cook at home",
+          "points": 22
+        },
+        {
+          "text": "Skip the coffee shop",
+          "points": 15
+        },
+        {
+          "text": "Use coupons",
+          "points": 12
+        },
+        {
+          "text": "Cancel subscriptions",
+          "points": 8
+        },
+        {
+          "text": "Put money in savings",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "starter-018",
+      "category": "Everyday",
+      "prompt": "Name something you might find in a junk drawer.",
+      "answers": [
+        {
+          "text": "Batteries",
+          "points": 30
+        },
+        {
+          "text": "Rubber bands",
+          "points": 25
+        },
+        {
+          "text": "Tape",
+          "points": 18
+        },
+        {
+          "text": "Scissors",
+          "points": 12
+        },
+        {
+          "text": "Takeout menus",
+          "points": 9
+        },
+        {
+          "text": "Pens",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-019",
+      "category": "Travel",
+      "prompt": "Name a place people go to relax on vacation.",
+      "answers": [
+        {
+          "text": "The beach",
+          "points": 42
+        },
+        {
+          "text": "A spa",
+          "points": 23
+        },
+        {
+          "text": "A pool",
+          "points": 14
+        },
+        {
+          "text": "A cabin",
+          "points": 10
+        },
+        {
+          "text": "A resort",
+          "points": 7
+        },
+        {
+          "text": "The mountains",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "starter-020",
+      "category": "Cats",
+      "prompt": "Name a pet that is not a cat or a dog.",
+      "answers": [
+        {
+          "text": "Fish",
+          "points": 28
+        },
+        {
+          "text": "Hamster",
+          "points": 22
+        },
+        {
+          "text": "Bird",
+          "points": 18
+        },
+        {
+          "text": "Rabbit",
+          "points": 14
+        },
+        {
+          "text": "Turtle",
+          "points": 11
+        },
+        {
+          "text": "Guinea pig",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "starter-021",
+      "category": "Everyday",
+      "prompt": "Name something you would be sad to lose.",
+      "answers": [
+        {
+          "text": "Your phone",
+          "points": 34
+        },
+        {
+          "text": "Your wallet",
+          "points": 24
+        },
+        {
+          "text": "Your keys",
+          "points": 16
+        },
+        {
+          "text": "A pet",
+          "points": 12
+        },
+        {
+          "text": "Your photos",
+          "points": 8
+        },
+        {
+          "text": "Your job",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-022",
+      "category": "Party",
+      "prompt": "Name a reason to throw a party.",
+      "answers": [
+        {
+          "text": "A birthday",
+          "points": 38
+        },
+        {
+          "text": "A wedding",
+          "points": 22
+        },
+        {
+          "text": "A graduation",
+          "points": 15
+        },
+        {
+          "text": "New Year's Eve",
+          "points": 12
+        },
+        {
+          "text": "A holiday",
+          "points": 8
+        },
+        {
+          "text": "A retirement",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "starter-023",
+      "category": "Party",
+      "prompt": "Name something people do when they finally win.",
+      "answers": [
+        {
+          "text": "Cheer or shout",
+          "points": 30
+        },
+        {
+          "text": "Jump up and down",
+          "points": 25
+        },
+        {
+          "text": "Hug someone",
+          "points": 18
+        },
+        {
+          "text": "Cry happy tears",
+          "points": 12
+        },
+        {
+          "text": "Dance",
+          "points": 9
+        },
+        {
+          "text": "Call a friend",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "starter-024",
+      "category": "Cats",
+      "prompt": "Name a place a cat likes to sleep.",
+      "answers": [
+        {
+          "text": "A sunny window",
+          "points": 42
+        },
+        {
+          "text": "A cardboard box",
+          "points": 23
+        },
+        {
+          "text": "Your bed",
+          "points": 14
+        },
+        {
+          "text": "The couch",
+          "points": 10
+        },
+        {
+          "text": "A laundry basket",
+          "points": 7
+        },
+        {
+          "text": "On your keyboard",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

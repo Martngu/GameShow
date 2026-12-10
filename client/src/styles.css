@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@source "./";
+
+@theme {
+  --color-stage: #07081a;
+  --color-panel: #121438;
+  --color-raise: #1c1f50;
+  --color-edge: #333879;
+  --color-spot: #7657ff;
+  --color-money: #ffc629;
+  --color-buzz: #ff2e55;
+  --color-go: #2ee59d;
+  --color-chalk: #f4f5ff;
+  --color-muted: #a9aedb;
+  /* Condensed show lettering from fonts already on the device: no internet needed. */
+  --font-show: "Bahnschrift", "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed",
+    "sans-serif-condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-sans: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  background: var(--color-stage);
+  color: var(--color-chalk);
+  font-family: var(--font-sans);
+  color-scheme: dark;
+}
+
+@layer components {
+  .show-type { font-family: var(--font-show); font-stretch: condensed; font-weight: 700; }
+
+  /* Two overhead beams and a floor glow. */
+  .stage-lights {
+    background:
+      conic-gradient(from 150deg at 14% -8%, transparent 0 8deg, rgb(118 87 255 / .28) 18deg, transparent 32deg),
+      conic-gradient(from 178deg at 86% -8%, transparent 0 8deg, rgb(56 132 255 / .24) 18deg, transparent 32deg),
+      radial-gradient(120% 60% at 50% 112%, rgb(118 87 255 / .35), transparent 70%),
+      var(--color-stage);
+  }
+
+  .panel { background: var(--color-panel); border: 1px solid var(--color-edge); border-radius: 14px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+    min-height: 2.5rem; padding: .45rem .9rem; border-radius: 10px;
+    background: var(--color-raise); border: 1px solid var(--color-edge);
+    font-weight: 600; cursor: pointer; user-select: none; text-align: center;
+  }
+  .btn:hover:not(:disabled) { filter: brightness(1.18); }
+  .btn:disabled { opacity: .38; cursor: not-allowed; }
+  .btn-gold { background: var(--color-money); border-color: var(--color-money); color: #241a00; }
+  .btn-go { background: var(--color-go); border-color: var(--color-go); color: #002b1a; }
+  .btn-red { background: var(--color-buzz); border-color: var(--color-buzz); color: #fff; }
+  .btn-on { background: var(--color-spot); border-color: #b5a3ff; }
+  .btn-sm { min-height: 2rem; padding: .2rem .6rem; font-size: .85rem; border-radius: 8px; }
+
+  .field {
+    width: 100%; min-height: 2.5rem; padding: .45rem .7rem; border-radius: 10px;
+    background: #0b0d29; border: 1px solid var(--color-edge); color: var(--color-chalk);
+  }
+
+  .money-tile {
+    background: linear-gradient(180deg, #2c2f8f, #1a1b5c);
+    border: 2px solid #4a4fc4; border-radius: 12px;
+    box-shadow: inset 0 2px 0 rgb(255 255 255 / .14), inset 0 -14px 24px rgb(0 0 0 / .28);
+  }
+  .money-text { color: var(--color-money); text-shadow: 0 3px 0 rgb(0 0 0 / .45); }
+}
+
+:focus-visible { outline: 3px solid var(--color-money); outline-offset: 2px; }
+
+/* Controller surfaces must react instantly to repeated taps. */
+.tap { touch-action: manipulation; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* Coins that drift down the winner screen. Each runs once; reduced motion shortens them to nothing. */
+@keyframes coin-fall {
+  0% { transform: translateY(-8vh) rotateY(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(108vh) rotateY(720deg); opacity: .9; }
+}
+.coin-fall { animation: coin-fall 7s ease-in 1 both; }
+
+/* Lobby particles: slow coins and sparkles drifting upward, looping forever. Off for "reduce motion". */
+@keyframes lobby-drift {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+  12% { opacity: var(--p-o); }
+  88% { opacity: var(--p-o); }
+  100% { transform: translate3d(var(--p-x), -112vh, 0) rotate(var(--p-r)); opacity: 0; }
+}
+.lobby-particle {
+  position: absolute; bottom: -10vh; display: block;
+  animation: lobby-drift var(--p-d) linear var(--p-delay) infinite;
+  will-change: transform, opacity;
+}
+.lobby-dot {
+  display: block; width: var(--p-size); height: var(--p-size); border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #fff1b0, var(--color-money) 55%, #b88700);
+  box-shadow: inset 0 0 0 2px rgb(138 104 0 / .5);
+}
+.lobby-spark {
+  display: block; width: calc(var(--p-size) * .6); height: calc(var(--p-size) * .6);
+  background: #fff6cf; transform: rotate(45deg); border-radius: 2px; box-shadow: 0 0 12px 3px rgb(255 198 41 / .6);
+}
+@media (prefers-reduced-motion: reduce) { .lobby-particle { display: none; } }
+
+/* A gentle bob for the lobby mascot. */
+@keyframes cat-bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-1.6vh) rotate(2deg); } }
+.cat-bob { animation: cat-bob 3.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .cat-bob { animation: none !important; } }
+
+/* Scrolls with touch or wheel but shows no scrollbar (long prompts on a phone). */
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

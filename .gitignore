@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/data/
+/packs/
+/games/
+public/uploads/
+pack.json
+.env
+.dev.vars
+.wrangler

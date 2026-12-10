@@ -1,0 +1,18 @@
+# Copy to /etc/systemd/system/ and edit the two CHANGE-ME values.
+[Unit]
+Description=Meowney Money game show
+After=network.target
+
+[Service]
+User=CHANGE-ME-your-linux-username
+WorkingDirectory=/opt/meowney-money
+Environment=PUBLIC_URL=https://meowney.maevede.cc
+Environment=BIND=127.0.0.1
+Environment=PORT=3000
+Environment=HOST_PIN=CHANGE-ME-long-admin-password
+# Check the path with: which node
+ExecStart=/usr/bin/node server/index.js
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+{
+  // Cloudflare config. NOT YET TESTED against a real deploy (see HANDOVER-CLOUDFLARE.md).
+  "name": "meowney-money",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // `wrangler deploy` and `wrangler dev` build the client first, so no separate build command is needed.
+  "build": { "command": "npm run build:cloudflare" },
+  // The built client (npm run build -> dist/) is served as static files, free and fast.
+  // Only these paths go through the Worker first; everything else is a static file or the single-page app.
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/ws", "/uploads/*", "/avatars/*"]
+  },
+  // One Durable Object ("Hub") runs the whole game: the API, the live rooms and the saved data.
+  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  // The server code reads and writes small JSON files with node:fs. On Cloudflare that is an in-memory
+  // copy that the Hub saves to Durable Object storage (worker/vfs.js).
+  "alias": { "node:fs": "./worker/fs-shim.js" }
+}

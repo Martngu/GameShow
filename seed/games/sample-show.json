@@ -1,0 +1,423 @@
+{
+  "id": "sample-show",
+  "name": "Sample Show",
+  "updatedAt": null,
+  "settings": {
+    "deductOnWrong": true,
+    "autoOpenBuzzers": true,
+    "playersCanArm": true,
+    "boosters": {
+      "double": 1,
+      "steal": 1,
+      "shield": 1
+    }
+  },
+  "rounds": [
+    {
+      "id": "round-board",
+      "type": "board",
+      "title": "Money Board",
+      "hideOnBuzz": true,
+      "values": [
+        100,
+        200,
+        300,
+        400,
+        500
+      ],
+      "categories": [
+        {
+          "id": "sci",
+          "title": "Science",
+          "clues": [
+            {
+              "id": "sci-q1",
+              "question": "Which planet is known as the Red Planet?",
+              "answer": "Mars",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "sci-q2",
+              "question": "Which gas do plants take in from the air for photosynthesis?",
+              "answer": "Carbon dioxide",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "sci-q3",
+              "question": "What is the chemical symbol for gold?",
+              "answer": "Au",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "sci-q4",
+              "question": "How many bones does a typical adult human have?",
+              "answer": "206",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "sci-q5",
+              "question": "Which mineral sits at 10 on the Mohs hardness scale?",
+              "answer": "Diamond",
+              "notes": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "geo",
+          "title": "Geography",
+          "clues": [
+            {
+              "id": "geo-q1",
+              "question": "What is the capital of Japan?",
+              "answer": "Tokyo",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "geo-q2",
+              "question": "Which is the largest ocean on Earth?",
+              "answer": "The Pacific",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "geo-q3",
+              "question": "Which river flows through the centre of Paris?",
+              "answer": "The Seine",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "geo-q4",
+              "question": "What is the capital of Australia?",
+              "answer": "Canberra",
+              "notes": "Sydney is the classic wrong answer.",
+              "image": ""
+            },
+            {
+              "id": "geo-q5",
+              "question": "Counting overseas territories, which country spans the most time zones?",
+              "answer": "France",
+              "notes": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "games",
+          "title": "Games",
+          "clues": [
+            {
+              "id": "games-q1",
+              "question": "How many squares are on a standard chessboard?",
+              "answer": "64",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "games-q2",
+              "question": "What is the highest possible score in one game of ten-pin bowling?",
+              "answer": "300",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "games-q3",
+              "question": "How many different tetromino shapes appear in Tetris?",
+              "answer": "Seven",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "games-q4",
+              "question": "How many dots are there in total on a standard six-sided die?",
+              "answer": "21",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "games-q5",
+              "question": "How many cards does each player start with in a two-player game of standard gin rummy?",
+              "answer": "Ten",
+              "notes": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "food",
+          "title": "Food",
+          "clues": [
+            {
+              "id": "food-q1",
+              "question": "Which fruit is dried to make a raisin?",
+              "answer": "Grape",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "food-q2",
+              "question": "What is the main ingredient of guacamole?",
+              "answer": "Avocado",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "food-q3",
+              "question": "Which Italian phrase describes pasta that is still firm to the bite?",
+              "answer": "Al dente",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "food-q4",
+              "question": "Which spice comes from the stigmas of a crocus flower?",
+              "answer": "Saffron",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "food-q5",
+              "question": "Which type of pastry is used to make profiteroles?",
+              "answer": "Choux",
+              "notes": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "misc",
+          "title": "Pot Luck",
+          "clues": [
+            {
+              "id": "misc-q1",
+              "question": "What do you call a word that reads the same forwards and backwards?",
+              "answer": "A palindrome",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "misc-q2",
+              "question": "What is the name of this shape?",
+              "answer": "Heptagon",
+              "notes": "Septagon is also acceptable.",
+              "image": "/uploads/sample-heptagon.png"
+            },
+            {
+              "id": "misc-q3",
+              "question": "What is the collective noun for a group of crows?",
+              "answer": "A murder",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "misc-q4",
+              "question": "In the Greek alphabet, which letter comes last?",
+              "answer": "Omega",
+              "notes": "",
+              "image": ""
+            },
+            {
+              "id": "misc-q5",
+              "question": "A farmer has seventeen sheep, and all but nine of them run away during a thunderstorm. While she is out searching the hills in the pouring rain for the missing animals, calling their names one by one, how many sheep does the farmer still have waiting safely in the field?",
+              "answer": "Nine",
+              "notes": "",
+              "image": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round-silhouette",
+      "type": "silhouette",
+      "title": "Who's That?",
+      "hideOnBuzz": true,
+      "durationSec": 20,
+      "mode": "silhouette",
+      "points": 300,
+      "items": [
+        {
+          "id": "item-rocket",
+          "image": "/uploads/sample-rocket.png",
+          "prompt": "What's that shape?",
+          "answer": "A rocket",
+          "notes": ""
+        },
+        {
+          "id": "item-teapot",
+          "image": "/uploads/sample-teapot.png",
+          "prompt": "What's that shape?",
+          "answer": "A teapot",
+          "notes": ""
+        },
+        {
+          "id": "item-guitar",
+          "image": "/uploads/sample-guitar.png",
+          "prompt": "What's that shape?",
+          "answer": "A guitar",
+          "notes": ""
+        },
+        {
+          "id": "item-cactus",
+          "image": "/uploads/sample-cactus.png",
+          "prompt": "What's that shape?",
+          "answer": "A cactus",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "round-fast",
+      "type": "fastmoney",
+      "title": "Fast Meowney Finale",
+      "hideOnBuzz": true,
+      "timerSec": 25,
+      "goal": 200,
+      "scoring": "versus",
+      "allowDuplicates": false,
+      "prompts": [
+        {
+          "id": "fm1",
+          "prompt": "Name something you do right after waking up.",
+          "notes": "Sample survey: the points are made up.",
+          "answers": [
+            {
+              "text": "Check your phone",
+              "points": 38
+            },
+            {
+              "text": "Use the toilet",
+              "points": 24
+            },
+            {
+              "text": "Brush your teeth",
+              "points": 17
+            },
+            {
+              "text": "Make coffee",
+              "points": 12
+            },
+            {
+              "text": "Hit snooze",
+              "points": 6
+            }
+          ]
+        },
+        {
+          "id": "fm2",
+          "prompt": "Name a food people eat with their hands.",
+          "notes": "Sample survey: the points are made up.",
+          "answers": [
+            {
+              "text": "Pizza",
+              "points": 41
+            },
+            {
+              "text": "Burger",
+              "points": 27
+            },
+            {
+              "text": "Fries",
+              "points": 16
+            },
+            {
+              "text": "Sandwich",
+              "points": 9
+            },
+            {
+              "text": "Tacos",
+              "points": 5
+            }
+          ]
+        },
+        {
+          "id": "fm3",
+          "prompt": "Name a reason someone might be late.",
+          "notes": "Sample survey: the points are made up.",
+          "answers": [
+            {
+              "text": "Traffic",
+              "points": 44
+            },
+            {
+              "text": "Overslept",
+              "points": 31
+            },
+            {
+              "text": "Public transport",
+              "points": 13
+            },
+            {
+              "text": "Lost keys",
+              "points": 7
+            },
+            {
+              "text": "Weather",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "fm4",
+          "prompt": "Name an animal you would see at a farm.",
+          "notes": "Sample survey: the points are made up.",
+          "answers": [
+            {
+              "text": "Cow",
+              "points": 39
+            },
+            {
+              "text": "Pig",
+              "points": 23
+            },
+            {
+              "text": "Chicken",
+              "points": 20
+            },
+            {
+              "text": "Horse",
+              "points": 10
+            },
+            {
+              "text": "Sheep",
+              "points": 6
+            }
+          ]
+        },
+        {
+          "id": "fm5",
+          "prompt": "Name something you take to the beach.",
+          "notes": "Sample survey: the points are made up.",
+          "answers": [
+            {
+              "text": "Towel",
+              "points": 36
+            },
+            {
+              "text": "Sunscreen",
+              "points": 29
+            },
+            {
+              "text": "Swimwear",
+              "points": 15
+            },
+            {
+              "text": "Umbrella",
+              "points": 11
+            },
+            {
+              "text": "Snacks",
+              "points": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
