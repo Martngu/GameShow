@@ -1,0 +1,1805 @@
+{
+  "id": "new-show-1afb66",
+  "name": "PARTICIPATE IF U LOVE RACISM",
+  "updatedAt": "2026-12-06T02:13:41.820Z",
+  "schema": 2,
+  "ownerId": "75f4f5cff7ecb32abc4e400df62e50ef",
+  "shareable": false,
+  "settings": {
+    "deductOnWrong": true,
+    "autoOpenBuzzers": true
+  },
+  "rounds": [
+    {
+      "id": "r_nu6apuugvu",
+      "type": "board",
+      "title": "Money board",
+      "hideOnBuzz": true,
+      "values": [
+        100,
+        200,
+        300,
+        400,
+        500
+      ],
+      "disappearDelaySec": 6,
+      "categories": [
+        {
+          "id": "c_fqy0nnyo7d",
+          "title": "Television",
+          "clues": [
+            {
+              "id": "q_9zp2b83b0k",
+              "question": "Running for eight seasons starting in 2013, this single-camera workplace sitcom is set in a fictional New York City police precinct and blends procedural jokes with ensemble banter.",
+              "answer": "Brooklyn nine-nine",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_s71imuozpj",
+              "question": "Running for eight seasons on Showtime starting in 2006, this series takes place in a sunny southern city and centers on a quiet lab specialist who hides a dark nighttime routine",
+              "answer": "Dexter",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_gnldntjk2s",
+              "question": "Directed by Greta Gerwig and released in summer 2023, this comedy turns a pink shiny, paradise upside down when a trip to the real world accidentally imports a big obsession with power dynamics, patriarchy and status symbols.",
+              "answer": "Barbie movie",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_7kdat378i6",
+              "question": "Tied to a massive hit song with billions of views, this franchise began in 2001 and keeps circling back to the importance of family.",
+              "answer": "Fast and furious",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_s3onn16d6v",
+              "question": "Released in 1998, this action-comedy pairs a rule-following detective with a loudmouth local cop and famously ends its credits with outtakes and bloopers.",
+              "answer": "Rush hour",
+              "notes": "Fun fact, jackie chan sang be a man in chinese. also is pro communism",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_8qtvwujt5b",
+          "title": "Mythology",
+          "clues": [
+            {
+              "id": "q_iy3em28yqp",
+              "question": "A titan in Greek mythology whom Zeus condemned to hold up the heavens for eternity after the Titans lost their war against the Olympian gods",
+              "answer": "Atlas",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_notti42fu6",
+              "question": "Thor's hammer",
+              "answer": "Mjölnir",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_3s7yiol22z",
+              "question": "He flew too close to the sun",
+              "answer": "Icarus",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "double",
+              "doubleScore": true,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_t0pc9a3ybd",
+              "question": "He stole fire from the gods for humans",
+              "answer": "Prometheus",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_d8eihs0tjy",
+              "question": "The man doomed to push a boulder uphill forever as punishment for cheating death.",
+              "answer": "Sisyphus ",
+              "notes": "The Punishment: Condemned to push a massive boulder up a steep mountain, only for it to roll back down to the bottom every single time it nears the peak.",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_7n3e253bpf",
+          "title": "Price is right",
+          "clues": [
+            {
+              "id": "q_cmv99w51db",
+              "question": "The price of decathlon's golfset for beginners (within 10 euros).",
+              "answer": "€ 179,99",
+              "notes": "https://www.decathlon.nl/p/golfset-first-rechtshandig-beginners/377017/m8981890",
+              "image": "/uploads/mx6lvqiv-3c6c21f2038a.png",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_rhe0oonpqy",
+              "question": "How much, does this house in Enschede, cost?",
+              "answer": "€ 975,000",
+              "notes": "NO • Transfer Tax \nNO Notary Fees (notariskosten) for drafting the transfer deed\nNO INCLUDED Land Registry Costs (kadasterkosten)",
+              "image": "/uploads/mx6libst-6d8f1f253812.png",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_aqaq6miiw3",
+              "question": "How much would a human kidney worth? (within 10K~).",
+              "answer": "€175,000 ",
+              "notes": "",
+              "image": "/uploads/mx6kz0db-f1a5fb048f7e.jpg",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_0lz1g6oahg",
+              "question": "Gold-flaked steak",
+              "answer": "~€900–€1,350",
+              "notes": "",
+              "image": "/uploads/mx6lyuu6-52291f9691fb.jpg",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_km3jnwh8ab",
+              "question": "How much is this 12.4 kg of gold bar cost?  (within 50K)",
+              "answer": "€1,325,000–€1,336,000",
+              "notes": "",
+              "image": "/uploads/mx6m0xu4-763a7865e290.jpg",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_c0bo9q2ge3",
+          "title": "Bofa deez pt. 2",
+          "clues": [
+            {
+              "id": "q_xmxtah2etb",
+              "question": "Before digital streaming, music came on these these physical format",
+              "answer": "CDs",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_p8bwrc1cnb",
+              "question": "The African country famous for its marathon runners and safaris",
+              "answer": "Kenya fit deez nuts in your mouth?",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_vtrrdevere",
+              "question": "The green dinosaur Mario rides",
+              "answer": "Yoshi deez nuts?",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_svin8wpxqb",
+              "question": "The Swiss dish where you dip bread into melted cheese",
+              "answer": "Fondue deez nuts",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_7vlacz386u",
+              "question": "Small green fantasy creature that loves stealing gold",
+              "answer": "Candace nuts fit in your mouth?",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_56ecgmfcne",
+          "title": "Gaymes.",
+          "clues": [
+            {
+              "id": "q_jfsybbv1gp",
+              "question": "Launching in 2016, and winning game of the year.  A team-based shooter that later went free-to-play and , it has crossed 100 million lifetime players",
+              "answer": "Overwatch",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_dw0cqnr6t3",
+              "question": "This post-apocalyptic action-adventure series has sold over 37 million copies globally and inspired a major television adaptation.",
+              "answer": "The last of us",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_soo6qf2u1c",
+              "question": "This episodic story-driven adventure game kicked off in 2015 with a rewind mechanic, eventually surpassing 20 million players for its original release.",
+              "answer": "Life is strange",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_850562tb3x",
+              "question": "Created mostly by a single developer in 2015, this top-down RPG famously lets you defeat enemies without killing them and uses bullet-hell dodging during encounters.",
+              "answer": "Undertale",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_o8lcssx3sa",
+              "question": "This stealth social game is infamous for tanking frame rates over unoptimized assets, one of which including a single toothbrush prop, having over 140,000 polygons, before being replaced.",
+              "answer": "Yandere Simulator",
+              "notes": "",
+              "image": "/uploads/mx6k7cew-e09775040885.png",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r_05s8wyp7ki",
+      "type": "board",
+      "title": "Money board",
+      "hideOnBuzz": true,
+      "values": [
+        200,
+        400,
+        600,
+        800,
+        1000
+      ],
+      "disappearDelaySec": 6,
+      "categories": [
+        {
+          "id": "c_ztvihky0ci",
+          "title": "Food",
+          "clues": [
+            {
+              "id": "q_jwq580bcrh",
+              "question": "The Japanese fish that can poison you if prepared wrong",
+              "answer": "Pufferfish",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_5kf2561xsu",
+              "question": "The food insects make with a mix of vomit, that can last for ages without spoiling",
+              "answer": "Honey",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_p2deuo15b7",
+              "question": "Pac-Man's shape was famously inspired by this food with a piece missin",
+              "answer": "Pizza",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_uyljex4enb",
+              "question": "The main ingredient in hummus",
+              "answer": "Chickpeas",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_2g73koblfd",
+              "question": "The nut used to make marzipan",
+              "answer": "Almond",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_khbh9ey850",
+          "title": "In breeding",
+          "clues": [
+            {
+              "id": "q_3u4spfenh1",
+              "question": "\"Survival of the fittest\" is a reference to this natural principle to this natural principle.",
+              "answer": "Natural selection",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_qwdcqpvleq",
+              "question": "Name 2 countries where in breeding is legal.",
+              "answer": "Netherlands, Belgium, France, Spain, Portugal, Japan, China, Russia, Argentina, Brazil, Luxembourg, Côte d'Ivoire, South Korea, Turkey, Latvia, India, Israel, the Philippines, Thailand.",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_to1g8vj32a",
+              "question": "The grandfather of natural selection, and married his first cousin.",
+              "answer": "Charles darwin",
+              "notes": "married his first cousin, was concerned it would cause defects, so he then tested in breeding on plants, discovered that it indeed does, then had 10 kids with her.",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "double",
+              "doubleScore": true,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_wmez1k5unp",
+              "question": "Considered the most inbred man in the world, he was the final monarch of the spanish habsburg dynasty",
+              "answer": "King Charles II",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_yjn1tg2o1b",
+              "question": "Ruling Egypt as the last active pharaoh of a Macedonian Greek line, this dynasty famously kept power inside the family through frequent sibling marriages.",
+              "answer": "Cleopatra",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_82mbgcozc1",
+          "title": "Geography",
+          "clues": [
+            {
+              "id": "q_13ra07hkzw",
+              "question": "Which country sits directly between North Korea and Norway",
+              "answer": "Russia.",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_ibmjuxbmd5",
+              "question": "Which ocean sits between America and Asia?",
+              "answer": "The pacific ocean",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_0638gohc5a",
+              "question": "The only country whose national flag isn't a rectangle or square",
+              "answer": "Nepal",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_5wsf1sf4hu",
+              "question": "The country usually counted as having the most islands",
+              "answer": "Sweden",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_cnshdikdsm",
+              "question": "This is the capital of Canada",
+              "answer": "Ottawa",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_8fuaor01uo",
+          "title": "Chronically online",
+          "clues": [
+            {
+              "id": "q_s6b88fbg9u",
+              "question": "This music video is sent by people of the internet often to troll.",
+              "answer": "Rick roll - never going to give you up",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "steal",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_c83u2jjoxy",
+              "question": "The body of Nyan Cat is this snack",
+              "answer": "Pop-tart",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_iput1dbcap",
+              "question": "The dog breed of the original Doge meme",
+              "answer": "Shiba Inu",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_djni0r7klo",
+              "question": "The maximum length of a Vine",
+              "answer": "6 seconds",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_4v0scv3ymz",
+              "question": "The secret US base millions signed up to \"storm\" in 2019",
+              "answer": "Area 51",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c_oan4pycrez",
+          "title": "Explained badly",
+          "clues": [
+            {
+              "id": "q_ejfu8tgked",
+              "question": "Your friends kills you because you were shady.",
+              "answer": "Among us",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_mrcecfa68t",
+              "question": "Child leaves home to run an animal fighting career.",
+              "answer": "Pokemon , Ash Ketchum",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_mgq65mb85w",
+              "question": "Orphan attends a school that tries to kill him every year",
+              "answer": "Harry pottter",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_t9v17i7hef",
+              "question": "Rich chronically depressed man dresses up with high tech suits, instead of going to therapy",
+              "answer": "Batman",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "risk",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            },
+            {
+              "id": "q_cqljhh35ht",
+              "question": "Guy takes a very long walk to throw away jewellery",
+              "answer": "Frodo  / Lord of the rings",
+              "notes": "",
+              "image": "",
+              "audio": "",
+              "disappearOnBuzz": true,
+              "card": "none",
+              "doubleScore": false,
+              "imageReveal": {
+                "mode": "none",
+                "style": "opacity",
+                "startPct": 0,
+                "durationSec": 20,
+                "stepSec": 5,
+                "steps": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90,
+                  100
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r_1zyk506t5k",
+      "type": "wager",
+      "title": "Wager and draw",
+      "hideOnBuzz": true,
+      "category": "Final wager",
+      "prompt": "These 2 countries share the longest international border.",
+      "answer": "Canada - America",
+      "notes": "1. Canada – United States: ~8,893 km (5,526 mi)\n2. Kazakhstan – Russia: ~7,644 km (4,750 mi)\n3. Argentina – Chile: ~6,691 km (4,158 mi)\n4. China – Mongolia: ~4,630 km (2,877 mi)\n",
+      "image": "",
+      "drawing": true
+    },
+    {
+      "id": "r_a6k28051d2",
+      "type": "fastmoney",
+      "title": "Fast meowney finale",
+      "hideOnBuzz": true,
+      "timerSec": 25,
+      "goal": 200,
+      "scoring": "versus",
+      "allowDuplicates": false,
+      "prompts": [
+        {
+          "id": "f_qfizjuz9jm",
+          "prompt": "Name Something You Need In Order To Get A Great Job",
+          "notes": "",
+          "answers": [
+            {
+              "text": "Resume",
+              "points": 34
+            },
+            {
+              "text": "Education",
+              "points": 30
+            },
+            {
+              "text": "Experience",
+              "points": 13
+            },
+            {
+              "text": "Good Looks",
+              "points": 8
+            },
+            {
+              "text": "Personality",
+              "points": 5
+            },
+            {
+              "text": "Intelligence",
+              "points": 3
+            },
+            {
+              "text": "Connections",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "f_eniqgj64on",
+          "prompt": "Name Something You See A Lot Of When You Look Out The Window On A Long Car Ride.",
+          "notes": "",
+          "answers": [
+            {
+              "text": "Trees",
+              "points": 41
+            },
+            {
+              "text": "Vehicles",
+              "points": 26
+            },
+            {
+              "text": "Fields",
+              "points": 9
+            },
+            {
+              "text": "Cows",
+              "points": 8
+            },
+            {
+              "text": "Road",
+              "points": 6
+            },
+            {
+              "text": "Billboards",
+              "points": 4
+            },
+            {
+              "text": "Mountains",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "f_a7eubmso3w",
+          "prompt": "Name Something You Wouldn’t Want To Do On A Rope Bridge.",
+          "notes": "",
+          "answers": [
+            {
+              "text": "Jump",
+              "points": 26
+            },
+            {
+              "text": "Lose Balance",
+              "points": 22
+            },
+            {
+              "text": "Run",
+              "points": 17
+            },
+            {
+              "text": "Swing It",
+              "points": 13
+            },
+            {
+              "text": "Drive",
+              "points": 7
+            },
+            {
+              "text": "Dance",
+              "points": 6
+            },
+            {
+              "text": "Look Down",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "f_7velm4m67b",
+          "prompt": "Which Class Do Students Take In College Thinking It Would Be An Easy ‘A’?",
+          "notes": "",
+          "answers": [
+            {
+              "text": "Art",
+              "points": 33
+            },
+            {
+              "text": "English",
+              "points": 26
+            },
+            {
+              "text": "Gym",
+              "points": 24
+            },
+            {
+              "text": "Music",
+              "points": 5
+            },
+            {
+              "text": "Psychology",
+              "points": 5
+            },
+            {
+              "text": "Cooking",
+              "points": 4
+            },
+            {
+              "text": "Drama",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "id": "f_1hzxuihbm6",
+          "prompt": "Tell Me A Specific Part Of Your Body That You Never Worry About Getting Fat.",
+          "notes": "",
+          "answers": [
+            {
+              "text": "Feet",
+              "points": 41
+            },
+            {
+              "text": "Hands",
+              "points": 22
+            },
+            {
+              "text": "Nose",
+              "points": 11
+            },
+            {
+              "text": "Ears",
+              "points": 10
+            },
+            {
+              "text": "Mouth",
+              "points": 7
+            },
+            {
+              "text": "Butt",
+              "points": 3
+            },
+            {
+              "text": "Neck",
+              "points": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
