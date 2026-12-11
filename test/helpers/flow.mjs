@@ -1,7 +1,7 @@
 // One full game, played through the Worker parts with fake WebSockets. Used twice (test/app.test.js):
 // once on a real temp folder, once with `node:fs` swapped for the Worker's in-memory file system.
 import assert from 'node:assert/strict';
-import { readdirSync, mkdirSync, writeFileSync } from 'node:fs'; // may be the Worker shim (see alias-fs.mjs)
+import { readdirSync, mkdirSync, writeFileSync, readFileSync as fsReadFileSync } from 'node:fs'; // may be the Worker shim (see alias-fs.mjs)
 import { createApp } from '../../worker/mini-router.js';
 import { createMiniIo } from '../../worker/mini-io.js';
 import { createGame } from '../../worker/app.js';
@@ -42,8 +42,8 @@ export async function runFlow({ baseDir }) {
     delete: async (keys) => keys.forEach((k) => map.delete(k)),
   });
   const gamesDir = `${baseDir}/games`;
-  assert.equal(seedShows({ readdirSync, mkdirSync, writeFileSync }, gamesDir, { 'sample-show': seedJson('sample-show') }), true);
-  assert.equal(seedShows({ readdirSync, mkdirSync, writeFileSync }, gamesDir, { x: {} }), false, 'seeds only once');
+  assert.equal(seedShows({ readdirSync, mkdirSync, writeFileSync, readFileSync: fsReadFileSync }, gamesDir, { 'sample-show': seedJson('sample-show') }), true);
+  assert.equal(seedShows({ readdirSync, mkdirSync, writeFileSync, readFileSync: fsReadFileSync }, gamesDir, { 'sample-show': seedJson('sample-show') }), false, 'a show is seeded only once');
 
   const app = createApp();
   const io = createMiniIo();

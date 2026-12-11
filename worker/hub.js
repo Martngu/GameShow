@@ -11,6 +11,7 @@ import { createGame } from './app.js';
 import { seedShows } from './seed.js';
 import meowneyTime from '../seed/games/meowney-time.json' with { type: 'json' };
 import sampleShow from '../seed/games/sample-show.json' with { type: 'json' };
+import newShow from '../seed/games/new-show-1afb66.json' with { type: 'json' };
 
 const PREFIX = 'vfs:';
 
@@ -29,7 +30,7 @@ export class Hub {
         persist: (op, path, value) => (op === 'set' ? state.storage.put(PREFIX + path, value) : state.storage.delete(PREFIX + path)),
       });
       setVfs(this.vfs);
-      if (seedShows(this.vfs.sync, '/games', { 'meowney-time': meowneyTime, 'sample-show': sampleShow })) console.log('First start: added the sample shows.');
+      if (seedShows(this.vfs.sync, '/games', { 'meowney-time': meowneyTime, 'sample-show': sampleShow, 'new-show-1afb66': newShow })) console.log('Added bundled shows.');
       this.game = createGame({ app: this.app, io: this.io, uploads: this.uploads, env });
     });
   }

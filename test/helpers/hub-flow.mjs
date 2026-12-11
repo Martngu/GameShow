@@ -19,7 +19,7 @@ const first = boot({ MARTIN_PASSWORD: 'hub-pw' });
 const login = await (await post(first, '/api/auth/login', { username: 'martin', password: 'hub-pw' })).json();
 assert.ok(login.token);
 const list = await (await first.fetch(new Request('http://x.test/api/templates', { headers: { 'x-session': login.token } }))).json();
-assert.deepEqual(list.map((t) => t.id).sort(), ['meowney-time', 'sample-show']);
+assert.deepEqual(list.map((t) => t.id).sort(), ['meowney-time', 'new-show-1afb66', 'sample-show']);
 first.game.stop();
 await new Promise((r) => setTimeout(r, 20)); // let the write-through saves finish
 
