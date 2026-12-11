@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { api } from '../lib/api.js';
 import { useApi } from '../lib/useApi.js';
 import { blankRound, ROUND_KINDS } from '../lib/templates.js';
@@ -12,6 +12,7 @@ export default function TemplateManager() {
   const [message, setMessage] = useState('');
   const [access, setAccess] = useState({ canExport: false, admin: false, exporters: [] });
   const [exporting, setExporting] = useState('');
+  const fileInput = useRef(null);
   const refresh = useCallback(async () => {
     const list = await run(api.list);
     if (list) setShows(list);
@@ -40,6 +41,44 @@ export default function TemplateManager() {
     await run(() => api.remove(show.id));
     refresh();
   };
+  // Saves a show as a .json file (a backup you can import again later).
+  const download = async (show) => {
+    const full = await run(() => api.get(show.id));
+    if (!full) return;
+    const { readOnly, ...data } = full;
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `${show.id}.json`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  };
+  // Reads a show .json file and saves it as a new show of yours.
+  const importFile = async (event) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    let data;
+    try {
+      data = JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
+    } catch {
+      setMessage('');
+      window.alert('That file is not a show file (it could not be read as JSON).');
+      return;
+    }
+    if (!data || typeof data !== 'object' || !Array.isArray(data.rounds)) {
+      window.alert('That file is not a show file (no rounds found).');
+      return;
+    }
+    const { id, ownerId, updatedAt, readOnly, ...rest } = data;
+    const made = await run(() => api.create(rest));
+    if (made) {
+      setMessage(`Imported "${made.name}".`);
+      refresh();
+    }
+  };
   const load = async (show) => {
     if (!window.confirm(`Put "${show.name}" on stage? Scores, history and used tiles are cleared.`)) return;
     if (await run(() => api.load(show.id, true))) setMessage(`"${show.name}" is on stage.`);
@@ -53,6 +92,8 @@ export default function TemplateManager() {
           <h1 className="show-type money-text grow text-4xl">My shows</h1>
           <a className="btn" href="/host">Host a game</a>
           {access.admin && <ExporterList names={access.exporters} onChange={(exporters) => setAccess((a) => ({ ...a, exporters }))} />}
+          <input ref={fileInput} type="file" accept=".json,application/json" className="hidden" onChange={importFile} />
+          <button className="btn" onClick={() => fileInput.current?.click()}>Import show file</button>
           <button className="btn btn-gold" onClick={create}>Create new show</button>
         </header>
         {error && <p role="alert" className="rounded-lg bg-buzz p-2 font-bold">{error}</p>}
@@ -81,6 +122,7 @@ export default function TemplateManager() {
                 )}
                 <button className="btn btn-sm" onClick={() => duplicate(show.id)}>Duplicate</button>
                 <button className="btn btn-sm" onClick={() => load(show)}>Put on stage</button>
+                <button className="btn btn-sm" onClick={() => download(show)}>Download</button>
                 {access.canExport && <button className="btn btn-sm" onClick={() => setExporting(exporting === show.id ? '' : show.id)}>Export</button>}
               </>
             )}
